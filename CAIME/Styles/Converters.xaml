@@ -1,0 +1,12 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:converters="clr-namespace:CAIME.Converters">
+
+    <converters:ColourConverter x:Key="ColourConverter"/>
+    <converters:CommandParametersConverter x:Key="CommandParametersConverter"/>
+    <converters:ImageConverter x:Key="ImageConverter"/>
+    <converters:InverseBoolConverter x:Key="InverseBoolConverter"/>
+    <converters:OpacityPercentConverter x:Key="OpacityPercentConverter"/>
+    <converters:RegionTownSizeConverter x:Key="RegionTownSizeConverter"/>
+    
+</ResourceDictionary>

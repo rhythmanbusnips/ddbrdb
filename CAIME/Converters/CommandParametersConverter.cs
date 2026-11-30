@@ -1,0 +1,20 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+using System;
+using System.Globalization;
+using System.Windows.Data;
+
+namespace CAIME.Converters
+{
+    public class CommandParametersConverter : IMultiValueConverter
+    {
+        public object Convert(object[] values, Type targetType, object parameter, CultureInfo culture)
+        {
+            return values.Clone();
+        }
+
+        public object[] ConvertBack(object value, Type[] targetTypes, object parameter, CultureInfo culture)
+        {
+            throw new NotSupportedException();
+        }
+    }
+}
